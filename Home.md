@@ -60,7 +60,7 @@
 * Clash:
   * 规则组: [iCloud.PrivateRelay.yaml](../raw/main/rulesets/iCloud.PrivateRelay.yaml "☁️ iCloud Private Relay")
 
-## V2版
+### V2版
 * Surge:
   * 不含规则集的模块:[Private_Relay.sgmodule](../raw/main/modules/Private_Relay.sgmodule " iRingo for iCloud Private Relay")
     * 域名集:
@@ -75,7 +75,7 @@
     * QUIC代理流量(可直连):[Private_Relay.QUIC.yaml](../raw/main/rulesets/Private_Relay.QUIC.yaml "iCloud Private Relay QUIC")
     * 检测与配置流量(需代理):[Private_Relay.Configs.yaml](../raw/main/rulesets/Private_Relay.Configs.yaml "iCloud Private Relay Configs")
 
-## V1版
+### V1版
 * Surge:
   * 不含规则集的模块:[iCloud_Private_Relay_Gateway.sgmodule](../raw/main/archive/modules/iCloud_Private_Relay_Gateway.sgmodule " Enable iCloud Private Relay on gateway")
     * 域名集:

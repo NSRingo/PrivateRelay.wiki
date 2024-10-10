@@ -1,5 +1,7 @@
+<!--ignore:start-->
 > ⚠️从 iOS 17.? 开始，「iCloud 专用代理」激活所使用的`mask-api.icloud.com`，不再可以通过 MitM 改写请求。  
 > ⚠️此模块已停止更新。  
+<!--ignore:end-->
 
 ## 简介
 * 保持模块/规则启用,即可让此网关下属终端设备正常直连使用「iCloud 专用代理」。

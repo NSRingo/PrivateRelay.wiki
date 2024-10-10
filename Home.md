@@ -50,6 +50,7 @@
       - [x] https://odoh.cloudflare-dns.com/dns-query
     - [x] 不安全的 http app 流量(insecure http app traffic)
 
+<!--ignore:start-->
 ## 安装链接
 ### 🆕V3版
 * Surge:
@@ -91,3 +92,4 @@
     * 针对策略组为`🍎 苹果服务`的模块(如:ACL4SSR):[iCloud_Private_Relay_Gateway_for_ACL4SSR.sgmodule](../raw/main/archive/modules/iCloud_Private_Relay_Gateway_for_ACL4SSR.sgmodule " Enable iCloud Private Relay on gateway")
 * Clash:
   * 规则组:[iCloud_Private_Relay.yaml](../raw/main/archive/rulesets/iCloud_Private_Relay.yaml "iCloud Private Relay")
+<!--ignore:end-->
